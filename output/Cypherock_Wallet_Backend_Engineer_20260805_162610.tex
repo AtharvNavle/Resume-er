@@ -1,0 +1,119 @@
+%-------------------------
+% One-Page Resume in Latex (Updated Version)
+%-------------------------
+\documentclass[letterpaper,9.7pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{graphicx}
+\usepackage{setspace}
+\input{glyphtounicode}
+% ---------- LINE SPACING ----------
+\setstretch{0.95}
+% ---------- MARGINS ----------
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.3in}
+\addtolength{\topmargin}{-0.85in}
+\addtolength{\textheight}{1.9in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+% ---------- SECTION FORMATTING ----------
+\titleformat{\section}{
+\vspace{-6pt}\scshape\raggedright\normalsize\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
+% ---------- ITEM SPACING ----------
+\setlist[itemize]{
+topsep=2pt,
+partopsep=0pt,
+parsep=0pt,
+itemsep=2pt
+}
+\pdfgentounicode=1
+\begin{document}
+%----------HEADING----------
+\begin{center}
+{\Huge \scshape {name}} \\ \vspace{4pt}
+\small
+\faGithub\ \href{https://github.com/{github}}{{github}} \;|\;
+\faLinkedin\ \href{https://www.linkedin.com/in/{linkedin}}{{linkedin}} \;|\;
+\faEnvelope\ \href{mailto:{email}}{{email}} \;|\;
+\faPhone\ {phone}
+\end{center}
+
+% EDUCATION
+\section*{EDUCATION}
+\vspace{2pt}
+\textbf{B.Tech in Computer Science and Engineering} \hfill \textit{Expected Jul 2026} \\
+Dr. Vishwanath Karad MIT World Peace University, Pune \\
+Current GPA: \textbf{7.62}
+\vspace{0.4em}
+\textbf{Diploma in Computer Technology} \hfill \textit{Jul 2021 – Jun 2023} \\
+Sou. Venutai Chavan Polytechnic, Vadgaon, Pune \\
+Current GPA: \textbf{82.86\%}
+
+
+% TECHNICAL SKILLS
+\section*{TECHNICAL SKILLS}
+\vspace{2pt}
+
+\begin{itemize}
+\item \textbf{Languages:} Python, SQL
+\item \textbf{Backend \& APIs:} FastAPI, REST APIs, SQLModel
+\item \textbf{Databases:} PostgreSQL, SQLAlchemy/SQLModel
+\item \textbf{Developer Tools:} Docker, AWS, Git/GitHub
+\end{itemize}
+
+
+
+% EXPERIENCE
+\section*{EXPERIENCE}
+\vspace{2pt}
+\textbf{Software Engineering Intern} $\vert$ \textbf{Deepmetric Technologies}\\
+
+\begin{itemize}
+\item Engineered a scalable backend service using Python and FastAPI, designing schemas for over 50 tables with SQLAlchemy/SQLModel and implementing RESTful endpoints via Alembic migrations.
+\item Optimized database queries and performance by developing complex business logic for FIFO inventory management and multi-stage QC approval processes.
+\end{itemize}
+
+
+% PROJECTS
+\section*{PROJECTS}
+\vspace{2pt}
+\textbf{DocMind API} $\vert$ FastAPI, PostgreSQL, ChromaDB, OpenAI API, Docker\\
+
+\begin{itemize}
+\item Engineered a production-ready RAG (Retrieval-Augmented Generation) API using Python and FastAPI to enable natural language querying over uploaded PDF documents.
+\item Designed an async document processing pipeline with background tasks for chunking, embedding generation via the OpenAI API, and vector storage in PostgreSQL.
+\end{itemize}
+\vspace{0.5em}
+\textbf{Collaborative Whiteboard Application} $\vert$ React, Node.js, MongoDB, Socket.io\\
+
+\begin{itemize}
+\item Developed a real-time collaborative whiteboard with React for dynamic digital sketching across distributed clients.
+\item Integrated WebSockets (Socket.io) to deliver low-latency synchronization and seamless concurrent user interactions.
+\end{itemize}
+
+
+% CERTIFICATIONS & VIRTUAL EXPERIENCE
+\section*{CERTIFICATIONS \& VIRTUAL EXPERIENCE}
+\vspace{2pt}
+
+\begin{itemize}
+\item \href{https://www.theforage.com/}{Software Engineering Virtual Experience (JPMorgan Chase \& Co.) — Forage} --- Forage \hfill \textit{Feb 2026} \\
+Set up a local development environment using Java Spring Boot to interface with a live financial data feed. Engineered an Apache Kafka messaging system for asynchronous transactions and real-time data streaming. Utilized JUnit for debugging and validating data integrity across distributed components.
+\item \href{https://maang.in/courses/certificate?id=AZ240145858389966}{AZ101: Master C++ for Data Structures and Algorithms — MAANG.in} --- MAANG.in \hfill \textit{Nov 2025} \\
+Completed a structured DSA curriculum in C++, covering complexity analysis, recursion, linked lists, stacks, queues, trees, graphs, sorting techniques, and advanced problem-solving patterns.
+\item \href{https://skillsoft.digitalbadges.skillsoft.com/b83224eb-d1d7-4aab-b29d-75fda8c1d077}{JavaScript: Getting Started with JavaScript Programming — Skillsoft} --- Skillsoft \hfill \textit{May 2023} \\
+Gained hands-on experience in core JavaScript fundamentals, including variables, functions, DOM manipulation, and event-driven programming for interactive web applications.
+\end{itemize}
+
+
+\end{document}

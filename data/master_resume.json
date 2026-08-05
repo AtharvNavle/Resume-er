@@ -1,0 +1,172 @@
+{
+  "name": "Atharv Navle",
+  "contact": {
+    "github": "AtharvNavle}{github.com/AtharvNavle}",
+    "linkedin": "atharv-navle}{linkedin.com/in/atharv-navle}",
+    "email": "atharvnavle@gmail.com}{atharvnavle@gmail.com}",
+    "phone": "+91 9665830042"
+  },
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institution": "Dr. Vishwanath Karad MIT World Peace University, Pune",
+      "location": null,
+      "start_date": null,
+      "end_date": "Expected Jul 2026",
+      "gpa": "7.62",
+      "details": []
+    },
+    {
+      "degree": "Diploma in Computer Technology",
+      "institution": "Sou. Venutai Chavan Polytechnic, Vadgaon, Pune",
+      "location": null,
+      "start_date": null,
+      "end_date": "Jul 2021 \u2013 Jun 2023",
+      "gpa": "82.86%",
+      "details": []
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages",
+      "items": [
+        "C++",
+        "Python",
+        "JavaScript",
+        "SQL"
+      ]
+    },
+    {
+      "name": "Backend & APIs",
+      "items": [
+        "FastAPI",
+        "Node.js",
+        "Express.js",
+        "REST APIs",
+        "SQLModel"
+      ]
+    },
+    {
+      "name": "AI / ML",
+      "items": [
+        "Retrieval-Augmented Generation (RAG)",
+        "Embeddings",
+        "Semantic Search",
+        "Prompt Engineering",
+        "LLM API Integration",
+        "Vector Databases",
+        "Ollama"
+      ]
+    },
+    {
+      "name": "Databases",
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "ChromaDB"
+      ]
+    },
+    {
+      "name": "Frameworks & Libraries",
+      "items": [
+        "Pandas",
+        "Matplotlib",
+        "OpenCV"
+      ]
+    },
+    {
+      "name": "Developer Tools",
+      "items": [
+        "Git/GitHub",
+        "Docker",
+        "AWS",
+        "Tableau",
+        "Replit",
+        "Cursor",
+        "Claude Code",
+        "IntelliJ",
+        "Postman"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "title": "Software Engineering Intern",
+      "company": "Deepmetric Technologies",
+      "location": null,
+      "start_date": "Jan 2026",
+      "end_date": "Jul 2026",
+      "bullets": [
+        "Engineered a scalable manufacturing ERP backend using FastAPI and PostgreSQL, designing schemas for 50+ tables and implementing 35+ RESTful endpoints via SQLModel and Alembic migrations.",
+        "Developed complex business logic for FIFO inventory management, automatic batch selection, and multi-stage QC approval processes, ensuring data integrity with robust error handling.",
+        "Collaborated on full-stack integration using React and Chakra UI, implementing RBAC (Role-Based Access Control) and optimizing data retrieval via advanced filtering and pagination.",
+        "Streamlined deployment workflows on Aiven Cloud, resolved critical CORS/SSL issues, and enforced PEP 8 standards to improve code maintainability across the codebase."
+      ],
+      "technologies": []
+    }
+  ],
+  "projects": [
+    {
+      "name": "Collaborative Whiteboard Application",
+      "technologies": "React, Node.js, MongoDB, Socket.io",
+      "start_date": "Oct",
+      "end_date": "Nov 2024",
+      "bullets": [
+        "Developed a real-time collaborative whiteboard with a feature-rich React canvas, supporting dynamic digital sketching across distributed clients.",
+        "Integrated WebSockets (Socket.io) to deliver low-latency synchronization, enabling seamless concurrent user interactions without visual lag.",
+        "Designed a scalable MongoDB database schema to track board states and user actions, establishing the foundation for persistent shared workspaces.",
+        "Streamlined frontend rendering through event batching, drastically reducing expensive re-draw operations to maintain steady frame rates during complex multi-user sessions."
+      ],
+      "links": {}
+    },
+    {
+      "name": "DocMind API",
+      "technologies": "FastAPI, PostgreSQL, ChromaDB, OpenAI API, Docker",
+      "start_date": "Mar",
+      "end_date": "Apr 2025",
+      "bullets": [
+        "Engineered a production-ready RAG (Retrieval-Augmented Generation) API enabling natural language querying over uploaded PDF documents using vector similarity search via ChromaDB.",
+        "Designed an async document processing pipeline using FastAPI BackgroundTasks \u2014 chunking, embedding generation via OpenAI \\texttt{text-embedding-3-small}, and vector storage with status tracking in PostgreSQL.",
+        "Implemented multi-document querying with source attribution, returning grounded answers with chunk-level citations to prevent hallucination."
+      ],
+      "links": {}
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Software Engineering Virtual Experience (JPMorgan Chase & Co.) \u2014 Forage",
+      "issuer": "Forage",
+      "date": "Feb 2026",
+      "url": "https://www.theforage.com/",
+      "details": [
+        "Set up a local development environment using Java Spring Boot to interface with a live financial data feed. Engineered an Apache Kafka messaging system for asynchronous transactions and real-time data streaming. Utilized JUnit for debugging and validating data integrity across distributed components."
+      ]
+    },
+    {
+      "name": "AZ101: Master C++ for Data Structures and Algorithms \u2014 MAANG.in",
+      "issuer": "MAANG.in",
+      "date": "Nov 2025",
+      "url": "https://maang.in/courses/certificate?id=AZ240145858389966",
+      "details": [
+        "Completed a structured DSA curriculum in C++, covering complexity analysis, recursion, linked lists, stacks, queues, trees, graphs, sorting techniques, and advanced problem-solving patterns."
+      ]
+    },
+    {
+      "name": "JavaScript: Getting Started with JavaScript Programming \u2014 Skillsoft",
+      "issuer": "Skillsoft",
+      "date": "May 2023",
+      "url": "https://skillsoft.digitalbadges.skillsoft.com/b83224eb-d1d7-4aab-b29d-75fda8c1d077",
+      "details": [
+        "Gained hands-on experience in core JavaScript fundamentals, including variables, functions, DOM manipulation, and event-driven programming for interactive web applications."
+      ]
+    }
+  ],
+  "raw_sections": {
+    "EDUCATION": "\n\\vspace{2pt}\n\\textbf{B.Tech in Computer Science and Engineering} \\hfill \\textit{Expected Jul 2026} \\\\\nDr. Vishwanath Karad MIT World Peace University, Pune \\\\\nCurrent GPA: \\textbf{7.62}\n\n\\vspace{0.4em}\n\\textbf{Diploma in Computer Technology} \\hfill \\textit{Jul 2021 -- Jun 2023} \\\\\nSou. Venutai Chavan Polytechnic, Vadgaon, Pune \\\\\nPercentage: \\textbf{82.86\\%}\n\n% SKILLS\n",
+    "TECHNICAL_SKILLS": "\n\\vspace{2pt}\n\\begin{itemize}\n\\item \\textbf{Languages:} C++, Python, JavaScript, SQL\n\\item \\textbf{Backend \\& APIs:} FastAPI, Node.js, Express.js, REST APIs, SQLModel\n\\item \\textbf{AI / ML:} Retrieval-Augmented Generation (RAG), Embeddings, Semantic Search, Prompt Engineering, LLM API Integration, Vector Databases, Ollama\n\\item \\textbf{Databases:} PostgreSQL, MySQL, MongoDB, ChromaDB\n\\item \\textbf{Frameworks \\& Libraries:} Pandas, Matplotlib, OpenCV\n\\item \\textbf{Developer Tools:} Git/GitHub, Docker, AWS, Tableau, Replit, Cursor, Claude Code, IntelliJ, Postman\n\\end{itemize}\n\n% WORK EXPERIENCE\n",
+    "EXPERIENCE": "\n\\vspace{2pt}\n\\textbf{Software Engineering Intern $|$ Deepmetric Technologies} \\hfill \\textit{Jan 2026 -- Jul 2026}\\\\[-0.3em]\n\\begin{itemize}\n\\item Engineered a scalable manufacturing ERP backend using \\textbf{FastAPI} and \\textbf{PostgreSQL}, designing schemas for 50+ tables and implementing 35+ RESTful endpoints via \\textbf{SQLModel} and \\textbf{Alembic} migrations.\n\\item Developed complex business logic for \\textbf{FIFO} inventory management, automatic batch selection, and multi-stage QC approval processes, ensuring data integrity with robust error handling.\n\\item Collaborated on full-stack integration using \\textbf{React} and \\textbf{Chakra UI}, implementing \\textbf{RBAC} (Role-Based Access Control) and optimizing data retrieval via advanced filtering and pagination.\n\\item Streamlined deployment workflows on \\textbf{Aiven Cloud}, resolved critical CORS/SSL issues, and enforced \\textbf{PEP 8} standards to improve code maintainability across the codebase.\n\\end{itemize}\n\n% PROJECTS\n",
+    "PROJECTS": "\n\\vspace{2pt}\n\\textbf{Collaborative Whiteboard Application $|$ React, Node.js, MongoDB, Socket.io} \\hfill \\textit{Oct -- Nov 2024}\\\\[-0.3em]\n\\begin{itemize}\n\\item Developed a real-time collaborative whiteboard with a feature-rich \\textbf{React} canvas, supporting dynamic digital sketching across distributed clients.\n\\item Integrated \\textbf{WebSockets (Socket.io)} to deliver low-latency synchronization, enabling seamless concurrent user interactions without visual lag.\n\\item Designed a scalable \\textbf{MongoDB} database schema to track board states and user actions, establishing the foundation for persistent shared workspaces.\n\\item Streamlined frontend rendering through event batching, drastically reducing expensive re-draw operations to maintain steady frame rates during complex multi-user sessions.\n\\end{itemize}\n\n\\vspace{0.5em}\n\\textbf{DocMind API $|$ FastAPI, PostgreSQL, ChromaDB, OpenAI API, Docker} \\hfill \\textit{Mar -- Apr 2025}\\\\[-0.3em]\n\\begin{itemize}\n\\item Engineered a production-ready \\textbf{RAG (Retrieval-Augmented Generation)} API enabling natural language querying over uploaded PDF documents using vector similarity search via \\textbf{ChromaDB}.\n\\item Designed an async document processing pipeline using \\textbf{FastAPI BackgroundTasks} --- chunking, embedding generation via OpenAI \\texttt{text-embedding-3-small}, and vector storage with status tracking in \\textbf{PostgreSQL}.\n\\item Implemented multi-document querying with source attribution, returning grounded answers with chunk-level citations to prevent hallucination.\n\\end{itemize}\n\n% CERTIFICATIONS\n",
+    "CERTIFICATIONS_\\_VIRTUAL_EXPERIENCE": "\n\\vspace{2pt}\n\\begin{itemize}\n\\item \\textbf{\\href{https://www.theforage.com/}{Software Engineering Virtual Experience (JPMorgan Chase \\& Co.) --- Forage}} \\hfill \\textit{Feb 2026} \\\\\nSet up a local development environment using \\textbf{Java Spring Boot} to interface with a live financial data feed. Engineered an \\textbf{Apache Kafka} messaging system for asynchronous transactions and real-time data streaming. Utilized \\textbf{JUnit} for debugging and validating data integrity across distributed components.\n\n\\item \\textbf{\\href{https://maang.in/courses/certificate?id=AZ240145858389966}{AZ101: Master C++ for Data Structures and Algorithms --- MAANG.in}} \\hfill \\textit{Nov 2025} \\\\\nCompleted a structured DSA curriculum in C++, covering complexity analysis, recursion, linked lists, stacks, queues, trees, graphs, sorting techniques, and advanced problem-solving patterns.\n\n\\item \\textbf{\\href{https://skillsoft.digitalbadges.skillsoft.com/b83224eb-d1d7-4aab-b29d-75fda8c1d077}{JavaScript: Getting Started with JavaScript Programming --- Skillsoft}} \\hfill \\textit{May 2023} \\\\\nGained hands-on experience in core JavaScript fundamentals, including variables, functions, DOM manipulation, and event-driven programming for interactive web applications.\n\\end{itemize}\n\\end{document}"
+  }
+}

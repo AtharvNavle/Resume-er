@@ -1,0 +1,52 @@
+[
+  {
+    "id": "Cypherock_Wallet_Backend_Engineer_20260805_191245",
+    "company_name": "Cypherock Wallet",
+    "role_title": "Backend Engineer",
+    "created_at": "2026-08-05T19:12:46.730247",
+    "pdf_path": "C:\\Users\\navle\\resume-er\\output\\Cypherock_Wallet_Backend_Engineer_20260805_191245.pdf",
+    "jd_hash": "test",
+    "changes_summary": [
+      "Test change"
+    ]
+  },
+  {
+    "id": "Cypherock_Wallet_Backend_Engineer_20260805_191426",
+    "company_name": "Cypherock Wallet",
+    "role_title": "Backend Engineer",
+    "created_at": "2026-08-05T19:14:27.892103",
+    "pdf_path": "C:\\Users\\navle\\resume-er\\output\\Cypherock_Wallet_Backend_Engineer_20260805_191426.pdf",
+    "jd_hash": "7bb44db3aeaa6f05",
+    "changes_summary": [
+      "Added to Databases: SQLAlchemy/SQLModel",
+      "Experience bullets: 4 \u2192 2",
+      "Projects reordered for relevance",
+      "Resume tailored with JD keywords and reordered sections for relevance."
+    ]
+  },
+  {
+    "id": "Cypherock_Wallet_Backend_Engineer_20260805_191548",
+    "company_name": "Cypherock Wallet",
+    "role_title": "Backend Engineer",
+    "created_at": "2026-08-05T19:15:49.051790",
+    "pdf_path": "C:\\Users\\navle\\resume-er\\output\\Cypherock_Wallet_Backend_Engineer_20260805_191548.pdf",
+    "jd_hash": "7bb44db3aeaa6f05",
+    "changes_summary": [
+      "Added to Databases: SQLAlchemy/SQLModel",
+      "Experience bullets: 4 \u2192 2",
+      "Projects reordered for relevance",
+      "Resume tailored with JD keywords and reordered sections for relevance."
+    ]
+  },
+  {
+    "id": "Cypherock_Wallet_Backend_Engineer_20260805_233028",
+    "company_name": "Cypherock Wallet",
+    "role_title": "Backend Engineer",
+    "created_at": "2026-08-05T23:30:30.006606",
+    "pdf_path": "C:\\Users\\navle\\resume-er\\output\\Cypherock_Wallet_Backend_Engineer_20260805_233028.pdf",
+    "jd_hash": "7bb44db3aeaa6f05",
+    "changes_summary": [
+      "Resume tailored with JD keywords and reordered sections for relevance."
+    ]
+  }
+]

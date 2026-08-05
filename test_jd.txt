@@ -1,0 +1,19 @@
+We are looking for a Backend Engineer to join our team at Cypherock Wallet. You will be responsible for building and maintaining our backend infrastructure using Python, FastAPI, and PostgreSQL. 
+
+Requirements:
+- 2+ years experience with Python and FastAPI
+- Strong experience with PostgreSQL, SQLAlchemy/SQLModel
+- Experience with Docker and AWS
+- Knowledge of REST API design and implementation
+- Experience with Alembic migrations
+- Familiarity with Redis, Celery for background tasks
+- Understanding of cryptocurrency/blockchain is a plus
+
+Responsibilities:
+- Design and implement scalable backend services
+- Optimize database queries and performance
+- Build and maintain CI/CD pipelines
+- Collaborate with frontend team on API contracts
+- Implement security best practices
+
+We offer competitive salary, equity, and the opportunity to work on cutting-edge crypto wallet technology.

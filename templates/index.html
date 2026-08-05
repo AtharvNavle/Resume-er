@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>resume-er — Tailor your resume to any job</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                        <polyline points="10 9 9 9 8 9"></polyline>
+                    </svg>
+                    <span>resume-er</span>
+                </div>
+                <nav class="header-nav">
+                    <span id="status-badge" class="badge badge--loading">Checking...</span>
+                </nav>
+            </div>
+        </header>
+
+        <main class="main">
+            <div class="container">
+                <section class="hero">
+                    <h1>Tailor your resume to any job in seconds</h1>
+                    <p class="hero-subtitle">Upload a job description, pick your focus, and get a tailored PDF resume that matches the role perfectly.</p>
+                    <div class="hero-badges">
+                        <span class="badge badge--success">Local LLM (qwen2.5:14b)</span>
+                        <span class="badge badge--info">LaTeX → PDF</span>
+                        <span class="badge badge--info">Private & Free</span>
+                    </div>
+                </section>
+
+                <div class="grid grid--two">
+                    <section class="card card--input">
+                        <header class="card-header">
+                            <h2>Job Description</h2>
+                            <label class="file-input-wrapper">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="17 8 12 3 7 8"></polyline>
+                                    <line x1="12" y1="3" x2="12" y2="15"></line>
+                                </svg>
+                                <span id="jd-file-name">Upload .txt or paste below</span>
+                                <input type="file" id="jd-file" accept=".txt,.md" hidden>
+                            </label>
+                        </header>
+                        <textarea 
+                            id="jd-text" 
+                            class="textarea" 
+                            placeholder="Paste the job description here...
+                            
+Example:
+We're looking for a Backend Engineer with 2+ years experience in Python, FastAPI, PostgreSQL. Experience with Docker, AWS, and building REST APIs required. Knowledge of RAG systems and vector databases a plus. You'll own the API layer for our AI platform..."
+                            rows="12"
+                        ></textarea>
+                        <div class="input-meta">
+                            <div class="char-count"><span id="jd-char-count">0</span> characters</div>
+                        </div>
+                    </section>
+
+                    <section class="card card--options">
+                        <header class="card-header">
+                            <h2>Target Role</h2>
+                        </header>
+                        <div class="form-group">
+                            <label for="company-name">Company Name</label>
+                            <input type="text" id="company-name" class="input" placeholder="e.g., Cypherock Wallet, ClearFeed, Asha Health" autocomplete="off">
+                        </div>
+                        <div class="form-group">
+                            <label for="role-title">Role Title</label>
+                            <input type="text" id="role-title" class="input" placeholder="e.g., Backend Engineer, AI Engineer, Full Stack Developer" autocomplete="off">
+                        </div>
+                        <div class="form-group">
+                            <label>Focus Areas</label>
+                            <div class="focus-chips" id="focus-chips">
+                                <label class="chip"><input type="checkbox" value="backend"> Backend</label>
+                                <label class="chip"><input type="checkbox" value="ai"> AI/ML</label>
+                                <label class="chip"><input type="checkbox" value="cloud"> Cloud/DevOps</label>
+                                <label class="chip"><input type="checkbox" value="fullstack"> Full Stack</label>
+                                <label class="chip"><input type="checkbox" value="data"> Data</label>
+                            </div>
+                            <input type="text" id="custom-focus" class="input" placeholder="Or type custom focus areas (comma-separated)">
+                        </div>
+                    </section>
+                </div>
+
+                <section class="card card--action">
+                    <button id="generate-btn" class="btn btn--primary btn--large" disabled>
+                        <span class="btn-text">
+                            <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                            </svg>
+                            Generate Tailored Resume
+                        </span>
+                        <span class="btn-loading" hidden>
+                            <svg class="spinner" width="20" height="20" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3" fill="none" stroke-dasharray="30 60" stroke-linecap="round"></circle>
+                            </svg>
+                            Tailoring with LLM...
+                        </span>
+                    </button>
+                    <p class="action-hint">Uses local Ollama (qwen2.5:14b) — your data never leaves your machine</p>
+                </section>
+
+                <section id="result-section" class="card card--result" hidden>
+                    <header class="card-header">
+                        <h2>Result</h2>
+                    </header>
+                    <div id="result-content" class="result-content"></div>
+                </section>
+
+                <section id="history-section" class="card card--history">
+                    <header class="card-header">
+                        <h2>Generation History</h2>
+                        <button id="refresh-history" class="btn btn--ghost btn--sm">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="23 4 23 10 17 10"></polyline>
+                                <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+                            </svg>
+                            Refresh
+                        </button>
+                    </header>
+                    <div id="history-list" class="history-list">
+                        <div class="history-empty">No generations yet. Create your first tailored resume!</div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <p>resume-er — Built with FastAPI, Ollama, and LaTeX</p>
+                <div class="footer-links">
+                    <a href="https://github.com/AtharvNavle" target="_blank" rel="noopener">GitHub</a>
+                    <a href="#" id="open-settings">Settings</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Settings Modal -->
+    <div id="settings-modal" class="modal" hidden>
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <header class="modal-header">
+                <h3>Settings</h3>
+                <button class="modal-close" id="close-settings">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </header>
+            <div class="modal-body">
+                <div class="setting-group">
+                    <h4>Ollama Configuration</h4>
+                    <div class="form-group">
+                        <label for="ollama-host">Ollama Host</label>
+                        <input type="text" id="ollama-host" class="input" value="http://localhost:11434">
+                    </div>
+                    <div class="form-group">
+                        <label for="ollama-model">Model</label>
+                        <input type="text" id="ollama-model" class="input" value="qwen2.5:14b">
+                        <p class="form-hint">Run <code>ollama pull qwen2.5:14b</code> to install</p>
+                    </div>
+                    <button id="test-ollama" class="btn btn--secondary btn--sm">Test Connection</button>
+                </div>
+                <div class="setting-group">
+                    <h4>LaTeX</h4>
+                    <div class="form-group">
+                        <label for="pdflatex-path">pdflatex Path</label>
+                        <input type="text" id="pdflatex-path" class="input" value="pdflatex">
+                        <p class="form-hint">Must be in PATH or provide full path</p>
+                    </div>
+                </div>
+                <div class="setting-group">
+                    <h4>Master Resume</h4>
+                    <label class="file-input-wrapper">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="17 8 12 3 7 8"></polyline>
+                            <line x1="12" y1="3" x2="12" y2="15"></line>
+                        </svg>
+                        <span>Upload master.tex</span>
+                        <input type="file" id="master-resume-file" accept=".tex" hidden>
+                    </label>
+                    <button id="parse-master" class="btn btn--secondary btn--sm" disabled>Parse & Load</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
