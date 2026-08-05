@@ -529,6 +529,26 @@ class ResumeErApp {
         div.textContent = text;
         return div.innerHTML;
     }
+
+    // ========================================
+    // Settings Modal
+    // ========================================
+    
+    openSettings() {
+        this.settingsModal.hidden = false;
+        document.body.style.overflow = 'hidden';
+        
+        // Load current settings
+        this.ollamaHostInput.value = localStorage.getItem('ollama_host') || 'http://localhost:11434';
+        this.ollamaModelInput.value = localStorage.getItem('ollama_model') || 'qwen2.5:14b';
+        this.pdflatexPathInput.value = localStorage.getItem('pdflatex_path') || 'pdflatex';
+    }
+    
+    closeSettings() {
+        this.settingsModal.hidden = true;
+        document.body.style.overflow = '';
+    }
+    
 }
 
 // Initialize app when DOM is ready

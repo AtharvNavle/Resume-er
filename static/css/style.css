@@ -99,6 +99,11 @@ body {
    Layout
    ======================================== */
 
+[hidden] {
+    display: none !important;
+}
+   ======================================== */
+
 .app {
     display: flex;
     flex-direction: column;
